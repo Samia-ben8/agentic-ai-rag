@@ -1,0 +1,5 @@
+L'intelligence artificielle est un domaine de l'informatique qui permet aux machines de simuler l'intelligence humaine.
+
+Les agents AI peuvent percevoir, raisonner et agir.
+
+Le RAG (Retrieval-Augmented Generation) combine un modèle de langage avec une base de connaissances externe.
